@@ -11,9 +11,9 @@ export const experience = [
     role: 'Technical Lead',
     company: 'Norovia',
     employment: 'Freelance',
-    period: 'May 2026 – Present',
+    period: 'May 2026 – Dec 2026',
     location: 'Remote',
-    description: 'Tech Lead at a B2B chemical distribution startup connecting industrial buyers with suppliers across the US. I work across product, infrastructure, and client-facing delivery, from discovery through deployment.',
+    description: 'Led product, infrastructure, and client-facing delivery for an early-stage B2B chemical distribution platform connecting industrial buyers with suppliers across the US. The project concluded in December 2026.',
   },
   {
     role: 'Web Developer',
