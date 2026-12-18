@@ -33,8 +33,7 @@ And at what point does the cost of victory outweigh the victory itself?`,
     date: '2026-12-12',
     topic: 'Reflection',
     title: 'My Castle Is Crumbling',
-    excerpt: 'My castle is still crumbling. My fireplace is still gone. But there are others at the pond, and tomorrow, we’ll fish again. :D',
-    content: `I live in a castle,
+    verse: [`I live in a castle,
 a small one, but it's fine! :D
 It used to be warm and sturdy,
 though it's weathering with time.
@@ -70,9 +69,9 @@ I patched another crack,
 sealed another leak,
 and kept my little castle standing.
 
-Until one day, I was driven from the pond.
+Until one day, I was driven from the pond.`,
 
-There was a big bear!
+`There was a big bear!
 I fought with all my might,
 but might was not enough.
 
@@ -109,9 +108,9 @@ The fish are plentiful when they come,
 though they don't come very often.
 
 And sometimes,
-I still feel cold.
+I still feel cold.`,
 
-My fireplace is quite extraordinary!
+`My fireplace is quite extraordinary!
 It doesn't need the usual firewood,
 like the ones in other castles.
 
@@ -177,9 +176,9 @@ trying to keep myself warm.
 
 But hey!
 Perhaps I'll meet someone at the pond
-with a really cool fireplace. :D
+with a really cool fireplace. :D`,
 
-Then I met a little robot!
+`Then I met a little robot!
 
 It goes beep boop
 whenever I tickle it.
@@ -226,9 +225,9 @@ Perhaps it was simply in its nature.
 Maybe next time,
 I'll share some of my fish with him.
 
-Hopefully, I'll get to meet his cubs, too. :D
+Hopefully, I'll get to meet his cubs, too. :D`,
 
-While fishing at the pond,
+`While fishing at the pond,
 I met a few really cool people.
 
 Some were as broken as I was.
@@ -263,6 +262,6 @@ and I still need my walking stick.
 But there are others at the pond.
 
 And tomorrow,
-we'll fish again. :D`,
+we'll fish again. :D`],
   },
 ];

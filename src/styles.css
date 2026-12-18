@@ -102,3 +102,32 @@
   border-left: 1px solid currentColor;
   color: inherit;
 }
+
+.musing-article.musing-poem {
+  width: min(100%, 34rem);
+}
+
+.musing-poem h2 {
+  margin-bottom: 1.75rem;
+}
+
+.musing-verse {
+  font: clamp(1rem, 0.95rem + 0.35vw, 1.2rem)/1.6 Georgia, serif;
+}
+
+.musing-verse p {
+  margin: 0;
+}
+
+.musing-verse p + p {
+  margin-top: 1rem;
+}
+
+.musing-verse-part + .musing-verse-part::before {
+  display: block;
+  width: 2rem;
+  margin: 2.25rem 0;
+  border-top: 1px solid currentColor;
+  opacity: 0.45;
+  content: '';
+}
