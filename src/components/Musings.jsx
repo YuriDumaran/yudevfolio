@@ -43,7 +43,7 @@ export default function Musings({ isNight, isThemeTransitioning, onToggleTheme }
 
       <section className="musing-reader" aria-live="polite">
         {activeMusing ? (
-          <article className={`musing-article ${activeMusing.verse ? 'musing-poem' : 'musing-essay'}`}>
+          <article className="musing-article">
             <div className="musing-article-meta">
               <span>{activeMusing.topic || 'MUSING'}</span>
               <time dateTime={activeMusing.date}>{formatDate(activeMusing.date)}</time>
