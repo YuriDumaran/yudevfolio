@@ -2,6 +2,7 @@
 // Each entry can have multiple paragraphs in `content`, separated by a blank line.
 export const musings = [
   {
+    id: 'the-paradox-of-gratitude',
     date: '2026-12-18',
     topic: 'Reflection',
     title: 'The paradox of gratitude',
@@ -28,6 +29,7 @@ And at what point does the cost of victory outweigh the victory itself?`,
     closing: 'If things could have been worse, does that necessarily mean things went well?',
   },
   {
+    id: 'my-castle-is-crumbling',
     date: '2026-12-12',
     topic: 'Reflection',
     title: 'My Castle Is Crumbling',

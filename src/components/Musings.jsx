@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Moon, Sun } from 'lucide-react';
 import { musings } from '../data/musings.js';
+import MusingViewCount from './MusingViewCount.jsx';
 
 function formatDate(date) {
   return new Intl.DateTimeFormat('en', { year: 'numeric', month: 'long', day: 'numeric' })
@@ -46,6 +47,7 @@ export default function Musings({ isNight, isThemeTransitioning, onToggleTheme }
             <div className="musing-article-meta">
               <span>{activeMusing.topic || 'MUSING'}</span>
               <time dateTime={activeMusing.date}>{formatDate(activeMusing.date)}</time>
+              <MusingViewCount key={activeMusing.id} id={activeMusing.id} />
             </div>
             <h2>{activeMusing.title}</h2>
             {activeMusing.excerpt && <p className="musing-article-excerpt">{activeMusing.excerpt}</p>}

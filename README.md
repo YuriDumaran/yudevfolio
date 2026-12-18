@@ -22,7 +22,7 @@ The site is published from the `gh-pages` branch at `https://yuridumaran.github.
 - Norovia is featured first as a completed project; its retired site is not linked.
 - NK Studio Portfolio is featured second as an in-development project.
 - Its project card uses a custom NK Studio wordmark while the site is in development.
-- Musings opens as a separate view with an entry sidebar and Previous/Next navigation. Add entries in `src/data/musings.js` with a date, topic, title, excerpt, and content; newest entries go at the top.
+- Musings opens as a separate view with an entry sidebar and Previous/Next navigation. Add entries in `src/data/musings.js` with an ID, date, topic, title, excerpt, and content. Put new entries at the top and keep each ID stable so its view count stays with the entry.
 - Update the Experience timeline in `src/data/experience.js`.
 - Update the page title and description in `index.html`.
 

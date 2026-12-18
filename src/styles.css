@@ -92,3 +92,13 @@
   border-top-color: #536951;
   color: #c5d5bf;
 }
+
+.musing-article-meta {
+  flex-wrap: wrap;
+}
+
+.musing-article-meta .musing-view-count {
+  padding-left: 12px;
+  border-left: 1px solid currentColor;
+  color: inherit;
+}
