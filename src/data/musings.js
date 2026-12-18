@@ -2,6 +2,32 @@
 // Each entry can have multiple paragraphs in `content`, separated by a blank line.
 export const musings = [
   {
+    date: '2026-12-18',
+    topic: 'Reflection',
+    title: 'The paradox of gratitude',
+    excerpt: 'Should we measure success by what remains standing, or by how much of ourselves remains intact?',
+    content: `Should we measure success by what remains standing,
+or by how much of ourselves remains intact?
+
+Should we be grateful for our hardships simply because things could have been worse?
+
+Case 1:
+
+A child who just graduated from kindergarten is celebrating with his mother at a nice restaurant. Yet he cries because his father isn't there. Perhaps his father passed away, works abroad, or left them for someone else. For the sake of this discussion, the reason is irrelevant.
+
+Meanwhile, another child has two loving parents who are barely making ends meet. Money comes and goes, but they are happy together.
+
+Who should consider themselves more fortunate? Does either child's hardship invalidate the other's?
+
+Case 2:
+
+Two countries go to war. Millions die, including civilians. Country A emerges victorious, but suffers three times as many casualties as Country B.
+
+Should Country A celebrate its victory? Does winning justify what it has lost?
+
+And at what point does the cost of victory outweigh the victory itself?`,
+  },
+  {
     date: '2026-12-12',
     topic: 'Reflection',
     title: 'My Castle Is Crumbling',
