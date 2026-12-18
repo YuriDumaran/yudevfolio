@@ -6,28 +6,26 @@ export const musings = [
     topic: 'Reflection',
     title: 'The paradox of gratitude',
     excerpt: 'Should we measure success by what remains standing, or by how much of ourselves remains intact?',
-    content: `Should we measure success by what remains standing,
-or by how much of ourselves remains intact?
-
-Should we be grateful for our hardships simply because things could have been worse?
-
-Case 1:
-
-A child who just graduated from kindergarten is celebrating with his mother at a nice restaurant. Yet he cries because his father isn't there. Perhaps his father passed away, works abroad, or left them for someone else. For the sake of this discussion, the reason is irrelevant.
+    content: 'Should we be grateful for our hardships simply because things could have been worse?',
+    sections: [
+      {
+        heading: 'Case 1:',
+        content: `A child who just graduated from kindergarten is celebrating with his mother at a nice restaurant. Yet he cries because his father isn't there. Perhaps his father passed away, works abroad, or left them for someone else. For the sake of this discussion, the reason is irrelevant.
 
 Meanwhile, another child has two loving parents who are barely making ends meet. Money comes and goes, but they are happy together.
 
-Who should consider themselves more fortunate? Does either child's hardship invalidate the other's?
-
-Case 2:
-
-Two countries go to war. Millions die, including civilians. Country A emerges victorious, but suffers three times as many casualties as Country B.
+Who should consider themselves more fortunate? Does either child's hardship invalidate the other's?`,
+      },
+      {
+        heading: 'Case 2:',
+        content: `Two countries go to war. Millions die, including civilians. Country A emerges victorious, but suffers three times as many casualties as Country B.
 
 Should Country A celebrate its victory? Does winning justify what it has lost?
 
-And at what point does the cost of victory outweigh the victory itself?
-
-If things could have been worse, does that necessarily mean things went well?`,
+And at what point does the cost of victory outweigh the victory itself?`,
+      },
+    ],
+    closing: 'If things could have been worse, does that necessarily mean things went well?',
   },
   {
     date: '2026-12-12',

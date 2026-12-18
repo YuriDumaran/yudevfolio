@@ -42,14 +42,25 @@ export default function Musings({ isNight, isThemeTransitioning, onToggleTheme }
 
       <section className="musing-reader" aria-live="polite">
         {activeMusing ? (
-          <article className="musing-article">
+          <article className={activeMusing.sections ? 'musing-article musing-essay' : 'musing-article'}>
             <div className="musing-article-meta">
               <span>{activeMusing.topic || 'MUSING'}</span>
               <time dateTime={activeMusing.date}>{formatDate(activeMusing.date)}</time>
             </div>
             <h2>{activeMusing.title}</h2>
             {activeMusing.excerpt && <p className="musing-article-excerpt">{activeMusing.excerpt}</p>}
-            <div className="musing-article-content">{activeMusing.content}</div>
+            {activeMusing.sections ? (
+              <div className="musing-article-content musing-essay-content">
+                <p>{activeMusing.content}</p>
+                {activeMusing.sections.map(({ heading, content }) => (
+                  <section key={heading}>
+                    <h3>{heading}</h3>
+                    {content.split('\n\n').map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+                  </section>
+                ))}
+                {activeMusing.closing && <p className="musing-essay-closing">{activeMusing.closing}</p>}
+              </div>
+            ) : <div className="musing-article-content">{activeMusing.content}</div>}
             <div className="musing-page-controls">
               <button type="button" onClick={() => setActiveIndex(index => index + 1)} disabled={activeIndex >= musings.length - 1}>
                 <ArrowLeft size={15} /> Previous
