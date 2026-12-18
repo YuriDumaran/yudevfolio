@@ -25,7 +25,9 @@ Two countries go to war. Millions die, including civilians. Country A emerges vi
 
 Should Country A celebrate its victory? Does winning justify what it has lost?
 
-And at what point does the cost of victory outweigh the victory itself?`},{date:`2026-12-12`,topic:`Reflection`,title:`My Castle Is Crumbling`,excerpt:`My castle is still crumbling. My fireplace is still gone. But there are others at the pond, and tomorrow, we’ll fish again. :D`,content:`I live in a castle,
+And at what point does the cost of victory outweigh the victory itself?
+
+If things could have been worse, does that necessarily mean things went well?`},{date:`2026-12-12`,topic:`Reflection`,title:`My Castle Is Crumbling`,excerpt:`My castle is still crumbling. My fireplace is still gone. But there are others at the pond, and tomorrow, we’ll fish again. :D`,content:`I live in a castle,
 a small one, but it's fine! :D
 It used to be warm and sturdy,
 though it's weathering with time.

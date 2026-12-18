@@ -25,7 +25,9 @@ Two countries go to war. Millions die, including civilians. Country A emerges vi
 
 Should Country A celebrate its victory? Does winning justify what it has lost?
 
-And at what point does the cost of victory outweigh the victory itself?`,
+And at what point does the cost of victory outweigh the victory itself?
+
+If things could have been worse, does that necessarily mean things went well?`,
   },
   {
     date: '2026-12-12',
