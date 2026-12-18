@@ -43,7 +43,7 @@ export default function Musings({ isNight, isThemeTransitioning, onToggleTheme }
 
       <section className="musing-reader" aria-live="polite">
         {activeMusing ? (
-          <article className={`musing-article${activeMusing.sections ? ' musing-essay' : ''}${activeMusing.verse ? ' musing-poem' : ''}`}>
+          <article className={`musing-article ${activeMusing.verse ? 'musing-poem' : 'musing-essay'}`}>
             <div className="musing-article-meta">
               <span>{activeMusing.topic || 'MUSING'}</span>
               <time dateTime={activeMusing.date}>{formatDate(activeMusing.date)}</time>
@@ -59,10 +59,10 @@ export default function Musings({ isNight, isThemeTransitioning, onToggleTheme }
                   </div>
                 ))}
               </div>
-            ) : activeMusing.sections ? (
+            ) : (
               <div className="musing-article-content musing-essay-content">
-                <p>{activeMusing.content}</p>
-                {activeMusing.sections.map(({ heading, content }) => (
+                {activeMusing.content.split('\n\n').map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+                {activeMusing.sections?.map(({ heading, content }) => (
                   <section key={heading}>
                     <h3>{heading}</h3>
                     {content.split('\n\n').map(paragraph => <p key={paragraph}>{paragraph}</p>)}
@@ -70,7 +70,7 @@ export default function Musings({ isNight, isThemeTransitioning, onToggleTheme }
                 ))}
                 {activeMusing.closing && <p className="musing-essay-closing">{activeMusing.closing}</p>}
               </div>
-            ) : <div className="musing-article-content">{activeMusing.content}</div>}
+            )}
             <div className="musing-page-controls">
               <button type="button" onClick={() => setActiveIndex(index => index + 1)} disabled={activeIndex >= musings.length - 1}>
                 <ArrowLeft size={15} /> Previous

@@ -2,6 +2,29 @@
 // Each entry can have multiple paragraphs in `content`, separated by a blank line.
 export const musings = [
   {
+    id: 'bad-habits',
+    date: '2026-12-18',
+    topic: 'Reflection',
+    title: 'Bad Habits',
+    content: `Movies often portray addiction as something gritty, repulsive, or even downright tragic. Yet vices, such as drinking and smoking, are sometimes portrayed as something cool.
+
+But are they really that different? If so, where do we draw the line?
+
+One person calls smoking a pack or two a day a vice, while another drinks sugary juice every day and calls it an addiction.
+
+A vice is generally a habit considered morally, socially, or personally undesirable or indulgent. Addiction, on the other hand, involves a compromised ability to exercise self-control.
+
+Can a vice become an addiction? Can an addiction simply be dismissed as a vice? Or do we just call our bad habits whatever makes us feel better about having them?
+
+I honestly don't know where I'm going with this.
+
+I should probably get some sleep. Staying up late has become a habit of mine.
+
+Or perhaps a vice?
+
+Oh well.`,
+  },
+  {
     id: 'the-paradox-of-gratitude',
     date: '2026-12-18',
     topic: 'Reflection',
